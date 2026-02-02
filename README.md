@@ -1,0 +1,1 @@
+# pylatex-beam-report
